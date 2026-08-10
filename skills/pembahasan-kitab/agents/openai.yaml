@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pembahasan Kitab"
+  short_description: "Tulis pembahasan soal matematika Kitab."
+  default_prompt: "Use $pembahasan-kitab to write comprehensive, consistent Indonesian math worked solutions in Markdown."
